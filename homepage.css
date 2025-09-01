@@ -1,0 +1,85 @@
+*{
+    margin:0;
+}
+body{
+    background-image: url(/resources/skyscrapers-from-low-angle-view.jpg);
+    background-size:cover;
+    scroll-behavior: smooth;
+    
+}
+nav{
+    font-size: larger;
+   background-color: #284e6d;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  height: 45px;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+}
+.Login{
+    background-color: white;
+    color:#284e6d;
+    height:40px;
+}
+.items{
+    
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.right{
+    height: 100vh;
+    width: 50%;
+    background-color: rgba(255, 255, 255, 0.568);
+    box-shadow: -10px 0px 17px 10px #284e6d62 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 50%;
+}
+.text{
+    font-size: 2rem ;
+    text-align: center;
+}
+ a{
+   color: white;
+   text-decoration: none;
+ }
+ .button{
+    display: flex;
+    justify-content: space-evenly;
+    color: #284e6d;
+ }
+ li{
+    list-style: none;
+    color: white;
+ }
+ button{
+    width: 90px;
+    height: 50px;
+    background-color: #284e6d;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    box-shadow: inset 3px 1px 5px 4px rgba(255, 255, 255, 0.158);
+ }
+ .rightnav{
+    width: 40%;
+    
+ }
+ section{
+    height: 100vh;
+    
+ }
+ #work #hire{
+    color: white;
+ }
+ .workhead{
+    color: white;
+    font-size: 3rem;
+    padding-top: 60px;
+    padding-left: 60px;
+ }
